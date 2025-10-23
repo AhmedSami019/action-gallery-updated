@@ -1,0 +1,57 @@
+[
+    {
+      "id": 1,
+      "title": "Vintage Leather Camera Bag",
+      "description": "Handmade leather camera bag from the 1970s in excellent condition.",
+      "currentBidPrice": 85.50,
+      "timeLeft": "2h 15m",
+      "bidsCount": 12,
+      "image": "https://i.ibb.co.com/844qPf1J/Bid1-min.png"
+    },
+    {
+      "id": 2,
+      "title": "Nintendo Game Boy (Original)",
+      "description": "Fully functional 1989 Nintendo Game Boy with Tetris cartridge included.",
+      "currentBidPrice": 132.00,
+      "timeLeft": "4h 40m",
+      "bidsCount": 27,
+      "image": "https://i.ibb.co.com/5WdDgFWt/Bid2-min.png"
+    },
+    {
+      "id": 3,
+      "title": "Signed First Edition - 'Dune' by Frank Herbert",
+      "description": "Rare signed first edition of the science fiction classic, well preserved.",
+      "currentBidPrice": 950.00,
+      "timeLeft": "1d 3h",
+      "bidsCount": 43,
+      "image": "https://i.ibb.co.com/bMw3dj2V/Bid3-min.png"
+    },
+    {
+      "id": 4,
+      "title": "Apple iPhone 13 Pro - 256GB - Sierra Blue",
+      "description": "Lightly used iPhone 13 Pro in great condition, unlocked for all carriers.",
+      "currentBidPrice": 715.00,
+      "timeLeft": "6h 10m",
+      "bidsCount": 19,
+      "image": "https://i.ibb.co.com/whBxXP45/Bid4-min.png"
+    },
+    {
+      "id": 5,
+      "title": "Mid-Century Modern Coffee Table",
+      "description": "Stylish and sturdy walnut coffee table with minimalist design.",
+      "currentBidPrice": 240.75,
+      "timeLeft": "3d 7h",
+      "bidsCount": 9,
+      "image": "https://i.ibb.co.com/jXZj09j/Bid6-min.png"
+    },
+    {
+        "id": 6,
+        "title": "Limited Edition LEGO Star Wars Millennium Falcon",
+        "description": "Rare collector's LEGO set with over 7,500 pieces, box slightly worn but all parts included.",
+        "currentBidPrice": 1225.00,
+        "timeLeft": "5d 12h",
+        "bidsCount": 56,
+        "image": "https://i.ibb.co.com/Hf6dwS0x/Bid7-min.png"
+      }
+  ]
+  
